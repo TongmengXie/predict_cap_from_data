@@ -1,0 +1,12 @@
+{
+ "version":"2.0-development",
+ "development":[400000,400009], "final":[500000,500049],
+ "learner":"tanh16", "optimizer":"SGD", "batch":16, "learning_rate":0.05, "replicates":3,
+ "estimator":"reverse", "windows":[[1,4],[5,8],[9,12]], "checkpoints":[0,4,8,12],
+ "aggregation":["resolved","summed","permuted","shuffled"],
+ "discovery":"kmeans-tree", "calibration":"ridge1",
+ "histories":[16,6], "degree":[3,2], "seed":87,
+ "gate":{"neutral_gain_pp":5,"median_flip":0.05},
+ "primary":"composite shifted 16 histories degree 3 summed minus resolved MAE",
+ "threshold_pp":1,"bootstrap_world_samples":10000,"final_authorized":false
+}

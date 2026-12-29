@@ -1,0 +1,195 @@
+{
+  "seed": 400000,
+  "kind": "composite",
+  "revision": {
+    "phase2/protocol.json": "ebfd07342a149a902e8c2b367a0d5d787ac99ee7dc69a9ad51ffd2109dd6d1bb",
+    "phase2/uv.lock": "a7fb9230cfa6ae46df90184faf66a355d31cfea4856b323b5ad99b9581e39b24",
+    "generator.py": "98583da70f557ee8882e0fb409b552b156c250038373d05d7dc1409d05155fd9",
+    "protocol.json": "1815bc4bbfbe5cd83615d3d0793824e94304f0ca84dbc50261930f254e79f876",
+    "phase2/metrics.json": "74e6759a46973e57948fcc3293b4b6f52f3b83b750795121605ff9fddf25deb6",
+    "phase2/phase2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "phase2/phase2/__main__.py": "31af37a4bbdc94ac2cda25d05bf904d9cd67c67d58dfc94fab41f4ea21b82d78",
+    "phase2/phase2/analysis.py": "1fd0697c486c95523ade82a9c1f4acb593c9e096d909ef77ba425c5029388fda",
+    "phase2/phase2/benchmark.py": "5cd3530b14fefa4e2fb893f164a088147b0cea41ad98824b73dd3aa5f8dfe537",
+    "phase2/phase2/discovery.py": "0e360bc92c549771c5bd4370ab438bd23b301c4dca2c2bdb80825b66d9382c62",
+    "phase2/phase2/history.py": "f8d5399eece9b0f26626b6e8716a52c3b53368f509f1402adaa037f189fe086b",
+    "phase2/phase2/profile.py": "5ecf9ae1f7300977807665548549e63eed87c9f1830f176f24c05fc0aeb706ab",
+    "phase2/phase2/train.py": "cb1b5033e9c79af5fa4ec56d982ba807a0b5d1d9b94ceb9ba3ee0390735d8617"
+  },
+  "protocol": {
+    "version": "2.0-development",
+    "development": [
+      400000,
+      400009
+    ],
+    "final": [
+      500000,
+      500049
+    ],
+    "learner": "tanh16",
+    "optimizer": "SGD",
+    "batch": 16,
+    "learning_rate": 0.05,
+    "replicates": 3,
+    "estimator": "reverse",
+    "windows": [
+      [
+        1,
+        4
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        9,
+        12
+      ]
+    ],
+    "checkpoints": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "aggregation": [
+      "resolved",
+      "summed",
+      "permuted",
+      "shuffled"
+    ],
+    "discovery": "kmeans-tree",
+    "calibration": "ridge1",
+    "histories": [
+      16,
+      6
+    ],
+    "degree": [
+      3,
+      2
+    ],
+    "seed": 87,
+    "gate": {
+      "neutral_gain_pp": 5,
+      "median_flip": 0.05
+    },
+    "primary": "composite shifted 16 histories degree 3 summed minus resolved MAE",
+    "threshold_pp": 1,
+    "bootstrap_world_samples": 10000,
+    "final_authorized": false
+  },
+  "manifest": {
+    "histories": [
+      "19522e1d690c19937ececa1ebde5b30bb458d64029fde00265acd61c725c33ff",
+      "cf8a93bf395dcbe98c25cf80ed9b31c99bbd1f75a7ef55ed528482074b9157b6",
+      "727298f0a22a182b6871fbc74ebd1e1d87faca8a7c6423e29f6fba45b8712060",
+      "a43fef5da4ae504ce76316c07d29a5763e4e3bd2499c9ca5ed13e0e52bcbb702",
+      "514fff83f55155fd8599ea3096dddae680803e22119b94d1f1b89c01b87924a1",
+      "60148a629fa8ab8999212edbd497179f9e41f3dcb299d864f0c1742da6cc17ac",
+      "c7d7a07208bf59f5b69f833a46d25310cee8e883b843086f66b9d6a915ce1b38",
+      "9e0486122f0338ffb59833ae88b4ec6d56aa02f5538cbe69d85cebc1f6e83f56",
+      "9f427fadeeaef2abdce60bc43f775ec55c00c606bc0be1a5971813583bc37348",
+      "392278929ba60c302d78b9b84cf69ed7f0f70439c7d55688c717a1dd132b5414",
+      "d46bd9d6cad22478efc1b0759b0f3fa56d752f0f926bad9ddef2c429d786044d",
+      "8cd2532ae5707f7b112d6671f8bb69f3cc3459a91dae3b2a15cffda0475e25b1",
+      "1b6bfc8e6ad0bbb58fac04736e341c5f4a471c484268e8ba4a4799da6597337c",
+      "c323f0dd378a04414a4d854c9f0f5c47b14e467a302744ac03a01fc5605ab49e",
+      "c8b6c3db652152d4785feadc717fe5acba905ff7dc4d9c180a6eb77cef2e661d",
+      "5472b7587537bce236ff1cf5d73414d044780ab8a9b6bc07233fd624d83bae32"
+    ],
+    "iid": [
+      "0d7ab77a9dbe69c489f0fa0498b9a9100d60b871ecb0566e9f77356efc57ff00",
+      "27e727bc1fbacbf6952573c8ab29d7aabc15cfd4fe5f8c282bf2ba1b1fb067a5",
+      "cf477521bdf618c96550ab45c99c884582810426c0377ae1ecd082c1085b3bc1",
+      "ad22514186479c8a2e27c0c3bb90175ffe3c64c42bb0c7c7e4612a3d3df4a558",
+      "3c309a11fd6d46e048fb4c9ad4b28487003adedb9f025272725ad1e433430ca6",
+      "e3b6c9e0273b36791c4c284dc60d8d7c3067f329b7cd57b46badbd354ce991ad",
+      "096192f1f935b5de45e66cfe0ba917c119a793263b7f3ccc3f7a7e11c682831a",
+      "f8ed008da997a185748257a827de56621478c3b53f5935d51d07fc09233ba946",
+      "6da3e1a050c2e53f2a36547d1e59cca0f12ba6e30b39186ad59543380d5d3f49",
+      "0c1297f403af8063b8d948e7c8f3c9938b7aeb837b12a7ec03c2dd6dbb6e83f8",
+      "489249403f86f7b97085988177bcac940e3716bcbe00af4c6ca58e60a92e24c8",
+      "e3357566cb8842c89d96ed02275765281389100873d156d276b37d1a517afaae",
+      "4ee0527e68262508cb9772b48488f75bcfbd8958e460afd833dc90232c194688",
+      "29a9bd4d032bf9a3ccc26dd2db6727034f54419c8bfe37d5d081602909c1adea",
+      "ee69f6e740a91de64c0f474a98b1c360ee51b961a2f37f6cfc5575e7c468466f",
+      "fe19a8a3046da459edb43d529075b6913c95f872897fb7dbd39d87f370487fc8",
+      "043a795636bb4e1410dbb3e18df061993e1350ab8ff723d1f2c13d7ea674c677",
+      "bf68bde64f50510f824fcf7d0a7dab15e66da71f41f477f34ff8570a7fe64501",
+      "2fa5d1479e2ea597266b85375438616ecb595cbdaafe75e2c47f96685bc4feed",
+      "fdd8b5518ef47d8ad8d9addc82538b60762331962c57a3d1d5034d9ab6c13328",
+      "de36114841ddba47aa86c03e2dd5b2ac62e03c5883e4a75d2dc693ded4f66af3",
+      "13da709273fb34cfd5ddd397a5d543539397d5878a46167f007f69ed8cd06e63",
+      "f7baa233d67973ebbfb0a42a59b77b5c5380e0feb5c36898f4a535f666a47764",
+      "e338fb64519c2ae925a97d0dc2495a66b35ae8a7a2c2341fa651d385a3eead4f",
+      "02aff53fae501994da0b7fe28b98131f7e4b216fdb213b490492c9f83cb218db",
+      "b9b3e90d4dda6dfb42302341e31aacee11b661f204bdd23ff6b3aa94fad37cf9",
+      "574494212c6a7d4e637ccea16830789d00d7243a9f572c0b1188f7b677ad23b0",
+      "105f8c07632d6053da388cfd40b9ee0ec067c71a8570e1dec7c1403a82e0a72c",
+      "65220452666c34ff7c243f11d159e0f24a8f31487022d8841a7350ae76b20ead",
+      "591e5d4538275dc2e7df744068feb24c2df150c77764b68daf35675551adf073",
+      "5148685c6bb179ac34e28b3cfd0a58eeb50788102fd6b8cbee9eca081590931c",
+      "8ef54e507f9bc3ac2cfebb88562b190d364285c5e8d6a47d06a6870187a39b2e"
+    ],
+    "shift": [
+      "d95c93f6776d157d1c93e36ae1a2acc3f9f6b62e6fc0dbe034dd5fe4a8d707bf",
+      "0df3ede267f3d2bdd2e02c8b1868b396321883e9fb189c6d085d2c98264b8553",
+      "c834f8b4bc11d94f3aabc273869f229bb37e7aedbd2656c77c6d65acb5eda39e",
+      "92c7202876df36fe79279e0d6b3085b57072fb864fd8ecd846cd23bcf912588e",
+      "de3f87bed5a4e6304d18686f61afa71d064ae54fa0fa3de14813248c16dbe400",
+      "e529d3c6e4e1f13f561aeb81f8e2947e7077f814f9bf786efa0586d2498db63a",
+      "e99e5dbe02d8f8af3f6cf9a2240a24885f172d6dc80b288d7d3c89af97b3afc2",
+      "26b42b0a8fdeb2fe32a9547c05fc294f905b526dffa1a3129c845a74a4ec8624",
+      "19193e82c0f2da47e2d5cf84bc316bd6982739d723f1bced3439d6cc235776fb",
+      "6cdfb220f4407ff4a910bf5061860e444e7c9576dfd2634eb0ee8c4d0d8caef8",
+      "36398c26d2313c69497c9903166d84b8ed1e2787eeb01eb9e14308844c17d4bc",
+      "00063ec1c35a7fab4683e7d9ec474e2ce9858eb752568c84f9adfdd82be1c188",
+      "6d9bb81978f6c803a90235ca55e1d6fcf6ae49fd15c90980a9317364c2ce0fda",
+      "e9efa9bfe1237f81f868eda234c6c170d2359a52144088475b37f78f40a55c53",
+      "8164a93f8d82c62778c968db727eab8fcc834dfc31390931dca4e79b7c4bd1db",
+      "0a7e09435390e228e163823f873ec8d02428d5b660ffb45918025cf8f982de4f",
+      "ed66ff4e4036323decebb420fbfa3616a433885663c59bde90a0161e6abc2239",
+      "fba7d69bdb08e6448cf4d317d9f03680799a0ac5426fb54b7e77e075a59e6c28",
+      "e7173c1948e52f4e66a72ed8f86ac10c6f44c2eccc9013e052fad46481373413",
+      "87b3429d4b1e4be08fd2a394c353672560f6081e6828a528696baad4c6c32ab8",
+      "a41e7dcd49e752b503c2a706be4b95d8970cb6ded5df7037c2da3b3de0961949",
+      "997f50c5f3d47c925db031706df5bbf48d5e0139084bf2116a8666e7fe6e5faf",
+      "56f9a2a75e8040aa0964ce641fc4828775b1b0b6bcab0bea2bab0d8818fa57ce",
+      "a9f88a2d287cfdc2ddec5a5fa68cc75b4878f1402720bd55edadd69fb4b8e8ec",
+      "9cba516504c7adc74088e01c66148a8a65d7ce10ce77499823d40599044660c4",
+      "239f85db71f59240fbc75ccf4d5ede2507abe536d6582d4fd4329a2145b03cc5",
+      "ca21875cc7784478ff65d148e21db52d1eb7664074ba34c0ba37ca90b720bea1",
+      "fda1854838d2e72e983db8491001e498282283c7554e439fb5da3de430aaa53b",
+      "ea9db885a16cd370aaca88649ae364bdfeb8abb27067c3d618e646c410eb4a15",
+      "4cb946da7549a7afc7df4839a700d2a248a7d17dd4e68dbd05d7bbcbc2f04af6",
+      "89483e1578a30cb1d63b1ec4d4289c2fc5fa24b8f2d2db6a0081dc5b319548f1",
+      "f44d647850bd3e5172cc5cf64361c36b005047b423edfd5e4c322a1e32245fff"
+    ],
+    "past": [
+      "eb4882d14a1c48e4b8a2e5fc094d842e9fee1be1e7b5fc34e681461c5159f4db"
+    ],
+    "test": [
+      "31c95fe15ffdfbab029b5f5a77467ed68c5bdc23585455e46510011143a5cb2d"
+    ],
+    "neutral": [
+      "550cd0e3a22c44767e3f713e29315813096f3c8483c9613dd215358aa49dcd4d"
+    ],
+    "probe_fit": [
+      "0d0f94b3bb70190e5086a81666e1167542523ade927b2c557d3b560967e9e3a1"
+    ],
+    "probe_test": [
+      "8259e6326567abcfab33e6700470c6d2ca5abb8ceb8ff08b53ddf38297b3de10"
+    ]
+  },
+  "command": [
+    "/users/wmd548/myproject/predict_cap_from_data/phase2/phase2/__main__.py",
+    "forecast",
+    "--world",
+    "400000",
+    "--output",
+    "runs/dev-400000"
+  ],
+  "python": "3.12.15 (main, Oct  7 2026, 04:52:47) [GCC 8.5.0 20210514 (Red Hat 8.5.0-29)]",
+  "threads": 1,
+  "peak_kib": 147164
+}

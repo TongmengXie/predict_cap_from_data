@@ -1,10 +1,12 @@
 # Attribution discovery
 
+[Phase 2 implementation and reproduction](phase2/README.md) · [Training dynamics development report](phase2/development/report.md)
+
 [Reproduce from a fresh clone](REPRODUCE.md)
 
 [Implementation methodology](METHODOLOGY.md) · [Final report](final/report.md) · [Final metrics](final/metrics.csv) · [Final costs](final/costs.csv)
 
-[Development report](development/report.md) · [Protocol](protocol.json) · [Research brief](attribution_discovery.md)
+[Development report](development/report.md) · [Protocol](protocol.json) · [Research brief](specs/attribution_discovery.md)
 
 ## Final decision
 
